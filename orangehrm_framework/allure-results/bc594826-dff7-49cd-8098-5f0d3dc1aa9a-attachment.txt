@@ -1,0 +1,4 @@
+//input[@name='username']
+//input[@name='password']
+//button[@type='submit' and contains(@class, 'orangehrm-login-button')]
+ No API called
